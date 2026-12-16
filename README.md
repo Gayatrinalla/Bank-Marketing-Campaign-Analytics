@@ -234,8 +234,8 @@ The local virtual environment is excluded from version control.
 ### 1. Clone the Repository
 
 ```bash
-git clone <https://github.com/Gayatrinalla>
-cd Bank_Marketing_AI_Analytics
+git clone https://github.com/Gayatrinalla/Bank-Marketing-Campaign-Analytics.git
+cd Bank-Marketing-Campaign-Analytics
 ```
 
 ### 2. Navigate to the Application Folder
